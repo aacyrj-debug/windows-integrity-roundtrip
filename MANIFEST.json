@@ -1,0 +1,43 @@
+{
+  "name": "Windows integrity round-trip",
+  "version": "0.1.0-release-candidate",
+  "created": "2026-12-30",
+  "provenance": "New original example inspired by documented Orion03 method; no original private scripts copied.",
+  "files": [
+    {
+      "file": "Invoke-IntegrityRoundTrip.ps1",
+      "sha256": "44EF680C1A74B1A12B53CD602A5E446BE57063BEA2007D90DAD1C90FFB43D2FA",
+      "bytes": 1947
+    },
+    {
+      "file": "LICENSE",
+      "sha256": "C286D570AB766A971AB3EDAB4D2DC6195E9F4DBDA01CE1054EE2CAB76595DF21",
+      "bytes": 1081
+    },
+    {
+      "file": "LICENSE-SCOPE.md",
+      "sha256": "5DAD12F12C425504EDD10FEEAE64A735E227B1E3FF33B6D338A5A91D22DE57FE",
+      "bytes": 415
+    },
+    {
+      "file": "README.md",
+      "sha256": "B2F7B4A82625B1EE4E9FFE2F45D1C5165A2A93D3099A567B9F6E47265AD47205",
+      "bytes": 2184
+    },
+    {
+      "file": "Run-Example.cmd",
+      "sha256": "A427D2993329BA087E85478882CCD3C2464B522E6A1B3E2180CC04FA3A9C2BB9",
+      "bytes": 378
+    },
+    {
+      "file": "TEST-RESULTS.md",
+      "sha256": "7FCE9FA0ECC4378D7732AC36D14547434FC16CA4A3937E102826C49D33E96B8C",
+      "bytes": 1233
+    },
+    {
+      "file": "Test-Integrity.cmd",
+      "sha256": "52D336D52006FE5084F3BBCF0C686EDCD843637BBE823A89780A44F3F194675A",
+      "bytes": 373
+    }
+  ]
+}
