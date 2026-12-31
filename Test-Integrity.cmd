@@ -1,12 +1,10 @@
 @echo off
-setlocal
-call "%~dp0Run-Example.cmd"
-if not "%errorlevel%"=="0" exit /b 10
-call "%~dp0Run-Example.cmd" --negative
-if not "%errorlevel%"=="3" exit /b 11
-call "%~dp0Run-Example.cmd" --unknown
-if not "%errorlevel%"=="2" exit /b 12
-call "%~dp0Run-Example.cmd" --negative extra
-if not "%errorlevel%"=="2" exit /b 13
-echo Four expected exit codes validated.
-exit /b 0
+setlocal EnableExtensions DisableDelayedExpansion
+set "ERRORLEVEL="
+rem Capture the caller's literal option text once. Never CALL or evaluate it.
+set INTEGRITY_CMD_OPTIONS=%*
+if defined INTEGRITY_CMD_OPTIONS exit /b 2
+if not exist "%~dp0Test-Integrity.ps1" exit /b 2
+where.exe pwsh.exe >nul 2>&1 || exit /b 2
+pwsh.exe -NoProfile -NonInteractive -File "%~dp0Test-Integrity.ps1"
+exit /b %errorlevel%

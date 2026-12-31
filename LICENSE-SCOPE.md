@@ -5,3 +5,4 @@ The existing MIT license applies only to the newly written project-owned code li
 - `Invoke-IntegrityRoundTrip.ps1`
 - `Run-Example.cmd`
 - `Test-Integrity.cmd`
+- `Test-Integrity.ps1`

@@ -20,8 +20,10 @@ jobs:
         shell: pwsh
         run: $PSVersionTable.PSVersion.ToString()
 
-      - name: Check four expected exit codes
+      - name: Check fixture digests, process status and cleanup
         shell: cmd
         run: |
+          setlocal EnableExtensions DisableDelayedExpansion
+          set "ERRORLEVEL="
           call Test-Integrity.cmd
           exit /b %errorlevel%

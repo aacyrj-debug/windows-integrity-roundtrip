@@ -1,13 +1,18 @@
 {
   "name": "Windows integrity round-trip",
-  "version": "0.1.0-release-candidate",
-  "created": "2026-12-30",
+  "version": "0.2.0-rc.2",
+  "created": "2026-12-31",
   "provenance": "New original example inspired by documented Orion03 method; no original private scripts copied.",
   "files": [
     {
+      "file": ".github/workflows/integrity-windows.yml",
+      "sha256": "947185E8D5E81F8E640157781BE7C0906A490E535E43EF054A7352CDEB451D9A",
+      "bytes": 699
+    },
+    {
       "file": "Invoke-IntegrityRoundTrip.ps1",
-      "sha256": "44EF680C1A74B1A12B53CD602A5E446BE57063BEA2007D90DAD1C90FFB43D2FA",
-      "bytes": 1947
+      "sha256": "A991D5E38206686E5C4F8B30551584B5D72EE2F30FE2F22628B8331C27F0B96D",
+      "bytes": 3766
     },
     {
       "file": "LICENSE",
@@ -16,28 +21,33 @@
     },
     {
       "file": "LICENSE-SCOPE.md",
-      "sha256": "5DAD12F12C425504EDD10FEEAE64A735E227B1E3FF33B6D338A5A91D22DE57FE",
-      "bytes": 415
+      "sha256": "74D37B2283130D278879C31771A0C88D12F0F9950D6CF81D8E7A49CC261BC82C",
+      "bytes": 438
     },
     {
       "file": "README.md",
-      "sha256": "B2F7B4A82625B1EE4E9FFE2F45D1C5165A2A93D3099A567B9F6E47265AD47205",
-      "bytes": 2184
+      "sha256": "AB710F24A6B16DCA0DB371508FF82A685818ADC74E198C0458D9D5EBBF7E014A",
+      "bytes": 5329
     },
     {
       "file": "Run-Example.cmd",
-      "sha256": "A427D2993329BA087E85478882CCD3C2464B522E6A1B3E2180CC04FA3A9C2BB9",
-      "bytes": 378
+      "sha256": "E29D8D64302EF193454C72DBBCA269471CA3C87A2550E9AE6B48D529B3F1308B",
+      "bytes": 396
     },
     {
       "file": "TEST-RESULTS.md",
-      "sha256": "7FCE9FA0ECC4378D7732AC36D14547434FC16CA4A3937E102826C49D33E96B8C",
-      "bytes": 1233
+      "sha256": "468F6CEA4E4A9707FFEFFD9363149EF1C83BA5765584786B672E6A38C7A2A81B",
+      "bytes": 1370
     },
     {
       "file": "Test-Integrity.cmd",
-      "sha256": "52D336D52006FE5084F3BBCF0C686EDCD843637BBE823A89780A44F3F194675A",
-      "bytes": 373
+      "sha256": "89DB81AFB8F22369CCF426BAB534B09A3E95A8D457D3F562472A37B7A3C8F28B",
+      "bytes": 408
+    },
+    {
+      "file": "Test-Integrity.ps1",
+      "sha256": "C201E8E14F49F8D86D4D0EAD39AB465C89A99166AFEA47A741604759EB504169",
+      "bytes": 6099
     }
   ]
 }

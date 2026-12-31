@@ -1,3 +1,5 @@
+> Historical record for the original 0.1.0 release candidate. The expanded harness has separate results. No hosted run is claimed here.
+
 # Test evidence — Windows
 
 30 December 2026, 12:27:13 BRT. Existing PowerShell 7.7.0 and CMD, no administrator elevation or execution-policy modification.
